@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hamm, Jordan": {
+      "orcid": "0000-0002-9868-6121",
+      "affiliations": [
+        {
+          "name": "New York University",
+          "identifier": "https://ror.org/0190ak572",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Nathan Kline Institute for Psychiatric Research",
+          "identifier": "https://ror.org/01s434164",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21517243",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001946",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001946",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "119 MB (134 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Local field potential (LFP) recordings associated with the study 'Global context rapidly shapes sensory responses in V1'. The dataset comprises 66 raw recording files totaling roughly 0.1 hours of data, redistributed in BIDS format from a public Zenodo deposit.",
+  "keywords": [
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "LFP"
+    },
+    {
+      "term": "primary visual cortex"
+    },
+    {
+      "term": "electrophysiology"
+    },
+    {
+      "term": "global context"
+    },
+    {
+      "term": "sensory processing"
+    }
+  ],
+  "source_hash": "e94e9522869cc8673129914fdcb827997cd28157a701417ff363b93ebae60bef"
+}
