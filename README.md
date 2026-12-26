@@ -17,6 +17,12 @@ All 66 MATLAB files contribute their V1 voltage matrix (`erp1`). The source file
 
 The export also includes the stimulus identities (`trials1`) and threshold flags (`rej`) for each matrix. It omits ACa voltage, time-frequency arrays and axes, locomotion signals, MATLAB containers and the separate imaging dataset.
 
+## File organization and BIDS directory layout
+
+Each `sub-*/ses-*/ieeg/` directory contains both tasks for one mouse session. For each task, open the BrainVision header (`.vhdr`) alongside the signal file (`.eeg`) and marker file (`.vmrk`). The matching iEEG JSON describes acquisition and epoch timing. Channel and event tables describe the traces. The electrode table and coordinate system JSON apply to both tasks. The session scans table lists both headers.
+
+At the dataset root, `participants.tsv` lists mice and the two task-specific event dictionaries define the codes. The quality report is in `derivatives/neuralreport/report.html`.
+
 ## Reading a matrix
 
 The paper describes a bipolar V1 electrode and a Warner Instruments DP-304A differential amplifier (0–500 Hz, gain 1,000), with Digitimer D400 mains noise cancellation. The electrode tables describe the two contacts as V1a and V1b without assigning polarity. Individual contact coordinates and sizes are unavailable.
