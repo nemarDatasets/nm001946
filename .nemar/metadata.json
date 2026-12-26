@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
   "description": "This derivative dataset provides trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation with control (random grating orientations) and oddball sequences. Data from 21 mice across 33 sessions, including pre-session and DREADD saline/deschloroclozapine sessions, are exported in BrainVision format with trials stored side by side. Stimulus codes, threshold-based rejection flags, and BIDS iEEG metadata accompany each file to support studies of global context effects on sensory responses.",
-  "methods_description": "LFPs were recorded from a bipolar V1 electrode with a differential amplifier (0-500 Hz, gain 1,000) and mains noise cancellation, sampled at 1000 Hz. Each trial spans 1,350 samples (-500 ms to just before +850 ms relative to stimulus onset). Voltage matrices were exported to BrainVision with pybv and matched to source files by SHA-256 hashes.",
+  "methods_description": "LFPs were recorded from a bipolar V1 electrode with a differential amplifier (0-500 Hz, gain 1,000) and mains noise cancellation, sampled at 1000 Hz. Each trial spans 1,350 samples (-500 ms to just before +850 ms relative to stimulus onset). Voltage matrices were exported to BrainVision with pybv and matched to source files by SHA-256 hashes. The trial indices in the event and channel tables refer to rows of the V1 matrix. Voltage units are undocumented.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -74,9 +74,6 @@
   "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
-  ],
-  "sizes": [
-    "119 MB (134 files)"
   ],
   "formats": [
     ".eeg",
