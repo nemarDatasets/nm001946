@@ -1,345 +1,345 @@
-onset	duration	channel	stimulus_code	rejected
-0.5	0	Trial001	7	0
-0.5	0	Trial002	5	0
-0.5	0	Trial003	8	0
-0.5	0	Trial004	3	0
-0.5	0	Trial005	2	0
-0.5	0	Trial006	5	0
-0.5	0	Trial007	2	0
-0.5	0	Trial008	7	0
-0.5	0	Trial009	7	0
-0.5	0	Trial010	6	0
-0.5	0	Trial011	3	0
-0.5	0	Trial012	3	0
-0.5	0	Trial013	8	0
-0.5	0	Trial014	8	0
-0.5	0	Trial015	2	0
-0.5	0	Trial016	7	0
-0.5	0	Trial017	3	0
-0.5	0	Trial018	6	0
-0.5	0	Trial019	2	0
-0.5	0	Trial020	5	0
-0.5	0	Trial021	2	0
-0.5	0	Trial022	3	0
-0.5	0	Trial023	7	0
-0.5	0	Trial024	4	0
-0.5	0	Trial025	5	0
-0.5	0	Trial026	3	0
-0.5	0	Trial027	6	0
-0.5	0	Trial028	1	0
-0.5	0	Trial029	2	0
-0.5	0	Trial030	2	0
-0.5	0	Trial031	1	0
-0.5	0	Trial032	2	0
-0.5	0	Trial033	6	0
-0.5	0	Trial034	1	0
-0.5	0	Trial035	8	0
-0.5	0	Trial036	3	0
-0.5	0	Trial037	3	0
-0.5	0	Trial038	5	0
-0.5	0	Trial039	1	0
-0.5	0	Trial040	6	0
-0.5	0	Trial041	4	0
-0.5	0	Trial042	7	0
-0.5	0	Trial043	5	0
-0.5	0	Trial044	1	0
-0.5	0	Trial045	5	0
-0.5	0	Trial046	2	0
-0.5	0	Trial047	6	0
-0.5	0	Trial048	8	0
-0.5	0	Trial049	2	0
-0.5	0	Trial050	4	0
-0.5	0	Trial051	4	0
-0.5	0	Trial052	5	0
-0.5	0	Trial053	5	0
-0.5	0	Trial054	6	0
-0.5	0	Trial055	6	0
-0.5	0	Trial056	4	0
-0.5	0	Trial057	5	0
-0.5	0	Trial058	7	0
-0.5	0	Trial059	5	0
-0.5	0	Trial060	7	0
-0.5	0	Trial061	5	1
-0.5	0	Trial062	2	0
-0.5	0	Trial063	2	0
-0.5	0	Trial064	2	0
-0.5	0	Trial065	7	0
-0.5	0	Trial066	3	0
-0.5	0	Trial067	3	0
-0.5	0	Trial068	7	0
-0.5	0	Trial069	8	0
-0.5	0	Trial070	1	0
-0.5	0	Trial071	8	0
-0.5	0	Trial072	7	0
-0.5	0	Trial073	8	0
-0.5	0	Trial074	4	0
-0.5	0	Trial075	5	0
-0.5	0	Trial076	2	0
-0.5	0	Trial077	6	0
-0.5	0	Trial078	2	0
-0.5	0	Trial079	1	0
-0.5	0	Trial080	7	0
-0.5	0	Trial081	4	0
-0.5	0	Trial082	4	0
-0.5	0	Trial083	4	0
-0.5	0	Trial084	7	0
-0.5	0	Trial085	3	0
-0.5	0	Trial086	7	0
-0.5	0	Trial087	3	0
-0.5	0	Trial088	2	0
-0.5	0	Trial089	5	0
-0.5	0	Trial090	7	0
-0.5	0	Trial091	6	0
-0.5	0	Trial092	4	0
-0.5	0	Trial093	7	0
-0.5	0	Trial094	8	0
-0.5	0	Trial095	3	0
-0.5	0	Trial096	2	0
-0.5	0	Trial097	3	0
-0.5	0	Trial098	7	0
-0.5	0	Trial099	1	0
-0.5	0	Trial100	8	0
-0.5	0	Trial101	2	0
-0.5	0	Trial102	1	0
-0.5	0	Trial103	7	0
-0.5	0	Trial104	3	0
-0.5	0	Trial105	8	0
-0.5	0	Trial106	2	0
-0.5	0	Trial107	1	0
-0.5	0	Trial108	8	0
-0.5	0	Trial109	6	0
-0.5	0	Trial110	6	0
-0.5	0	Trial111	4	0
-0.5	0	Trial112	2	0
-0.5	0	Trial113	8	0
-0.5	0	Trial114	4	0
-0.5	0	Trial115	6	0
-0.5	0	Trial116	1	0
-0.5	0	Trial117	2	0
-0.5	0	Trial118	1	0
-0.5	0	Trial119	1	0
-0.5	0	Trial120	5	0
-0.5	0	Trial121	7	0
-0.5	0	Trial122	7	0
-0.5	0	Trial123	6	0
-0.5	0	Trial124	3	0
-0.5	0	Trial125	2	0
-0.5	0	Trial126	1	0
-0.5	0	Trial127	8	0
-0.5	0	Trial128	3	0
-0.5	0	Trial129	7	0
-0.5	0	Trial130	3	0
-0.5	0	Trial131	4	0
-0.5	0	Trial132	3	0
-0.5	0	Trial133	5	0
-0.5	0	Trial134	1	1
-0.5	0	Trial135	7	1
-0.5	0	Trial136	1	0
-0.5	0	Trial137	7	0
-0.5	0	Trial138	5	0
-0.5	0	Trial139	1	0
-0.5	0	Trial140	5	0
-0.5	0	Trial141	5	0
-0.5	0	Trial142	1	0
-0.5	0	Trial143	6	0
-0.5	0	Trial144	7	0
-0.5	0	Trial145	2	0
-0.5	0	Trial146	8	0
-0.5	0	Trial147	7	0
-0.5	0	Trial148	5	0
-0.5	0	Trial149	2	1
-0.5	0	Trial150	4	1
-0.5	0	Trial151	8	0
-0.5	0	Trial152	6	0
-0.5	0	Trial153	4	0
-0.5	0	Trial154	8	1
-0.5	0	Trial155	6	0
-0.5	0	Trial156	5	0
-0.5	0	Trial157	5	0
-0.5	0	Trial158	2	0
-0.5	0	Trial159	3	0
-0.5	0	Trial160	3	0
-0.5	0	Trial161	4	1
-0.5	0	Trial162	5	0
-0.5	0	Trial163	1	0
-0.5	0	Trial164	4	0
-0.5	0	Trial165	8	0
-0.5	0	Trial166	8	0
-0.5	0	Trial167	1	0
-0.5	0	Trial168	4	0
-0.5	0	Trial169	5	0
-0.5	0	Trial170	5	0
-0.5	0	Trial171	4	0
-0.5	0	Trial172	5	0
-0.5	0	Trial173	6	0
-0.5	0	Trial174	8	0
-0.5	0	Trial175	7	0
-0.5	0	Trial176	3	0
-0.5	0	Trial177	4	0
-0.5	0	Trial178	1	0
-0.5	0	Trial179	1	0
-0.5	0	Trial180	4	0
-0.5	0	Trial181	1	0
-0.5	0	Trial182	7	0
-0.5	0	Trial183	3	0
-0.5	0	Trial184	2	0
-0.5	0	Trial185	5	0
-0.5	0	Trial186	8	0
-0.5	0	Trial187	2	0
-0.5	0	Trial188	7	0
-0.5	0	Trial189	3	0
-0.5	0	Trial190	1	0
-0.5	0	Trial191	1	0
-0.5	0	Trial192	8	0
-0.5	0	Trial193	2	0
-0.5	0	Trial194	6	0
-0.5	0	Trial195	2	0
-0.5	0	Trial196	6	0
-0.5	0	Trial197	8	0
-0.5	0	Trial198	4	0
-0.5	0	Trial199	1	0
-0.5	0	Trial200	6	0
-0.5	0	Trial201	1	0
-0.5	0	Trial202	6	0
-0.5	0	Trial203	1	0
-0.5	0	Trial204	6	0
-0.5	0	Trial205	3	0
-0.5	0	Trial206	6	0
-0.5	0	Trial207	3	0
-0.5	0	Trial208	8	0
-0.5	0	Trial209	8	0
-0.5	0	Trial210	7	0
-0.5	0	Trial211	4	0
-0.5	0	Trial212	6	0
-0.5	0	Trial213	6	0
-0.5	0	Trial214	6	0
-0.5	0	Trial215	7	1
-0.5	0	Trial216	1	0
-0.5	0	Trial217	7	0
-0.5	0	Trial218	8	0
-0.5	0	Trial219	4	0
-0.5	0	Trial220	3	0
-0.5	0	Trial221	5	0
-0.5	0	Trial222	2	0
-0.5	0	Trial223	7	0
-0.5	0	Trial224	3	0
-0.5	0	Trial225	5	0
-0.5	0	Trial226	8	0
-0.5	0	Trial227	4	0
-0.5	0	Trial228	5	0
-0.5	0	Trial229	3	0
-0.5	0	Trial230	8	0
-0.5	0	Trial231	8	0
-0.5	0	Trial232	3	0
-0.5	0	Trial233	7	0
-0.5	0	Trial234	5	0
-0.5	0	Trial235	5	0
-0.5	0	Trial236	3	0
-0.5	0	Trial237	4	0
-0.5	0	Trial238	4	0
-0.5	0	Trial239	3	0
-0.5	0	Trial240	5	0
-0.5	0	Trial241	6	0
-0.5	0	Trial242	1	0
-0.5	0	Trial243	3	0
-0.5	0	Trial244	6	0
-0.5	0	Trial245	8	0
-0.5	0	Trial246	4	0
-0.5	0	Trial247	3	0
-0.5	0	Trial248	6	0
-0.5	0	Trial249	2	0
-0.5	0	Trial250	6	0
-0.5	0	Trial251	4	0
-0.5	0	Trial252	4	0
-0.5	0	Trial253	5	0
-0.5	0	Trial254	4	0
-0.5	0	Trial255	6	0
-0.5	0	Trial256	1	0
-0.5	0	Trial257	2	0
-0.5	0	Trial258	8	0
-0.5	0	Trial259	6	0
-0.5	0	Trial260	4	0
-0.5	0	Trial261	5	0
-0.5	0	Trial262	7	0
-0.5	0	Trial263	2	0
-0.5	0	Trial264	1	0
-0.5	0	Trial265	2	0
-0.5	0	Trial266	7	0
-0.5	0	Trial267	4	0
-0.5	0	Trial268	2	0
-0.5	0	Trial269	8	0
-0.5	0	Trial270	2	0
-0.5	0	Trial271	2	0
-0.5	0	Trial272	5	0
-0.5	0	Trial273	5	0
-0.5	0	Trial274	4	0
-0.5	0	Trial275	5	0
-0.5	0	Trial276	8	0
-0.5	0	Trial277	5	0
-0.5	0	Trial278	1	0
-0.5	0	Trial279	6	0
-0.5	0	Trial280	1	0
-0.5	0	Trial281	1	0
-0.5	0	Trial282	5	0
-0.5	0	Trial283	5	0
-0.5	0	Trial284	2	0
-0.5	0	Trial285	8	0
-0.5	0	Trial286	6	0
-0.5	0	Trial287	4	0
-0.5	0	Trial288	8	0
-0.5	0	Trial289	2	0
-0.5	0	Trial290	8	0
-0.5	0	Trial291	4	0
-0.5	0	Trial292	4	0
-0.5	0	Trial293	3	0
-0.5	0	Trial294	8	0
-0.5	0	Trial295	7	0
-0.5	0	Trial296	1	0
-0.5	0	Trial297	4	0
-0.5	0	Trial298	1	0
-0.5	0	Trial299	6	0
-0.5	0	Trial300	1	0
-0.5	0	Trial301	4	0
-0.5	0	Trial302	3	0
-0.5	0	Trial303	6	0
-0.5	0	Trial304	6	0
-0.5	0	Trial305	6	0
-0.5	0	Trial306	8	0
-0.5	0	Trial307	6	0
-0.5	0	Trial308	5	0
-0.5	0	Trial309	1	0
-0.5	0	Trial310	2	0
-0.5	0	Trial311	1	0
-0.5	0	Trial312	8	1
-0.5	0	Trial313	8	1
-0.5	0	Trial314	8	0
-0.5	0	Trial315	3	0
-0.5	0	Trial316	4	0
-0.5	0	Trial317	6	0
-0.5	0	Trial318	7	0
-0.5	0	Trial319	5	0
-0.5	0	Trial320	3	0
-0.5	0	Trial321	7	0
-0.5	0	Trial322	7	0
-0.5	0	Trial323	2	0
-0.5	0	Trial324	3	0
-0.5	0	Trial325	3	0
-0.5	0	Trial326	2	0
-0.5	0	Trial327	4	0
-0.5	0	Trial328	8	0
-0.5	0	Trial329	6	0
-0.5	0	Trial330	1	0
-0.5	0	Trial331	1	0
-0.5	0	Trial332	6	0
-0.5	0	Trial333	3	0
-0.5	0	Trial334	7	0
-0.5	0	Trial335	2	0
-0.5	0	Trial336	3	0
-0.5	0	Trial337	4	0
-0.5	0	Trial338	3	0
-0.5	0	Trial339	1	0
-0.5	0	Trial340	7	0
-0.5	0	Trial341	7	0
-0.5	0	Trial342	7	0
-0.5	0	Trial343	4	0
-0.5	0	Trial344	8	0
+onset	duration	channel	stimulus_code	rejected	trial_index	group
+0.5	0	Trial001	7	0	1	V1
+0.5	0	Trial002	5	0	2	V1
+0.5	0	Trial003	8	0	3	V1
+0.5	0	Trial004	3	0	4	V1
+0.5	0	Trial005	2	0	5	V1
+0.5	0	Trial006	5	0	6	V1
+0.5	0	Trial007	2	0	7	V1
+0.5	0	Trial008	7	0	8	V1
+0.5	0	Trial009	7	0	9	V1
+0.5	0	Trial010	6	0	10	V1
+0.5	0	Trial011	3	0	11	V1
+0.5	0	Trial012	3	0	12	V1
+0.5	0	Trial013	8	0	13	V1
+0.5	0	Trial014	8	0	14	V1
+0.5	0	Trial015	2	0	15	V1
+0.5	0	Trial016	7	0	16	V1
+0.5	0	Trial017	3	0	17	V1
+0.5	0	Trial018	6	0	18	V1
+0.5	0	Trial019	2	0	19	V1
+0.5	0	Trial020	5	0	20	V1
+0.5	0	Trial021	2	0	21	V1
+0.5	0	Trial022	3	0	22	V1
+0.5	0	Trial023	7	0	23	V1
+0.5	0	Trial024	4	0	24	V1
+0.5	0	Trial025	5	0	25	V1
+0.5	0	Trial026	3	0	26	V1
+0.5	0	Trial027	6	0	27	V1
+0.5	0	Trial028	1	0	28	V1
+0.5	0	Trial029	2	0	29	V1
+0.5	0	Trial030	2	0	30	V1
+0.5	0	Trial031	1	0	31	V1
+0.5	0	Trial032	2	0	32	V1
+0.5	0	Trial033	6	0	33	V1
+0.5	0	Trial034	1	0	34	V1
+0.5	0	Trial035	8	0	35	V1
+0.5	0	Trial036	3	0	36	V1
+0.5	0	Trial037	3	0	37	V1
+0.5	0	Trial038	5	0	38	V1
+0.5	0	Trial039	1	0	39	V1
+0.5	0	Trial040	6	0	40	V1
+0.5	0	Trial041	4	0	41	V1
+0.5	0	Trial042	7	0	42	V1
+0.5	0	Trial043	5	0	43	V1
+0.5	0	Trial044	1	0	44	V1
+0.5	0	Trial045	5	0	45	V1
+0.5	0	Trial046	2	0	46	V1
+0.5	0	Trial047	6	0	47	V1
+0.5	0	Trial048	8	0	48	V1
+0.5	0	Trial049	2	0	49	V1
+0.5	0	Trial050	4	0	50	V1
+0.5	0	Trial051	4	0	51	V1
+0.5	0	Trial052	5	0	52	V1
+0.5	0	Trial053	5	0	53	V1
+0.5	0	Trial054	6	0	54	V1
+0.5	0	Trial055	6	0	55	V1
+0.5	0	Trial056	4	0	56	V1
+0.5	0	Trial057	5	0	57	V1
+0.5	0	Trial058	7	0	58	V1
+0.5	0	Trial059	5	0	59	V1
+0.5	0	Trial060	7	0	60	V1
+0.5	0	Trial061	5	1	61	V1
+0.5	0	Trial062	2	0	62	V1
+0.5	0	Trial063	2	0	63	V1
+0.5	0	Trial064	2	0	64	V1
+0.5	0	Trial065	7	0	65	V1
+0.5	0	Trial066	3	0	66	V1
+0.5	0	Trial067	3	0	67	V1
+0.5	0	Trial068	7	0	68	V1
+0.5	0	Trial069	8	0	69	V1
+0.5	0	Trial070	1	0	70	V1
+0.5	0	Trial071	8	0	71	V1
+0.5	0	Trial072	7	0	72	V1
+0.5	0	Trial073	8	0	73	V1
+0.5	0	Trial074	4	0	74	V1
+0.5	0	Trial075	5	0	75	V1
+0.5	0	Trial076	2	0	76	V1
+0.5	0	Trial077	6	0	77	V1
+0.5	0	Trial078	2	0	78	V1
+0.5	0	Trial079	1	0	79	V1
+0.5	0	Trial080	7	0	80	V1
+0.5	0	Trial081	4	0	81	V1
+0.5	0	Trial082	4	0	82	V1
+0.5	0	Trial083	4	0	83	V1
+0.5	0	Trial084	7	0	84	V1
+0.5	0	Trial085	3	0	85	V1
+0.5	0	Trial086	7	0	86	V1
+0.5	0	Trial087	3	0	87	V1
+0.5	0	Trial088	2	0	88	V1
+0.5	0	Trial089	5	0	89	V1
+0.5	0	Trial090	7	0	90	V1
+0.5	0	Trial091	6	0	91	V1
+0.5	0	Trial092	4	0	92	V1
+0.5	0	Trial093	7	0	93	V1
+0.5	0	Trial094	8	0	94	V1
+0.5	0	Trial095	3	0	95	V1
+0.5	0	Trial096	2	0	96	V1
+0.5	0	Trial097	3	0	97	V1
+0.5	0	Trial098	7	0	98	V1
+0.5	0	Trial099	1	0	99	V1
+0.5	0	Trial100	8	0	100	V1
+0.5	0	Trial101	2	0	101	V1
+0.5	0	Trial102	1	0	102	V1
+0.5	0	Trial103	7	0	103	V1
+0.5	0	Trial104	3	0	104	V1
+0.5	0	Trial105	8	0	105	V1
+0.5	0	Trial106	2	0	106	V1
+0.5	0	Trial107	1	0	107	V1
+0.5	0	Trial108	8	0	108	V1
+0.5	0	Trial109	6	0	109	V1
+0.5	0	Trial110	6	0	110	V1
+0.5	0	Trial111	4	0	111	V1
+0.5	0	Trial112	2	0	112	V1
+0.5	0	Trial113	8	0	113	V1
+0.5	0	Trial114	4	0	114	V1
+0.5	0	Trial115	6	0	115	V1
+0.5	0	Trial116	1	0	116	V1
+0.5	0	Trial117	2	0	117	V1
+0.5	0	Trial118	1	0	118	V1
+0.5	0	Trial119	1	0	119	V1
+0.5	0	Trial120	5	0	120	V1
+0.5	0	Trial121	7	0	121	V1
+0.5	0	Trial122	7	0	122	V1
+0.5	0	Trial123	6	0	123	V1
+0.5	0	Trial124	3	0	124	V1
+0.5	0	Trial125	2	0	125	V1
+0.5	0	Trial126	1	0	126	V1
+0.5	0	Trial127	8	0	127	V1
+0.5	0	Trial128	3	0	128	V1
+0.5	0	Trial129	7	0	129	V1
+0.5	0	Trial130	3	0	130	V1
+0.5	0	Trial131	4	0	131	V1
+0.5	0	Trial132	3	0	132	V1
+0.5	0	Trial133	5	0	133	V1
+0.5	0	Trial134	1	1	134	V1
+0.5	0	Trial135	7	1	135	V1
+0.5	0	Trial136	1	0	136	V1
+0.5	0	Trial137	7	0	137	V1
+0.5	0	Trial138	5	0	138	V1
+0.5	0	Trial139	1	0	139	V1
+0.5	0	Trial140	5	0	140	V1
+0.5	0	Trial141	5	0	141	V1
+0.5	0	Trial142	1	0	142	V1
+0.5	0	Trial143	6	0	143	V1
+0.5	0	Trial144	7	0	144	V1
+0.5	0	Trial145	2	0	145	V1
+0.5	0	Trial146	8	0	146	V1
+0.5	0	Trial147	7	0	147	V1
+0.5	0	Trial148	5	0	148	V1
+0.5	0	Trial149	2	1	149	V1
+0.5	0	Trial150	4	1	150	V1
+0.5	0	Trial151	8	0	151	V1
+0.5	0	Trial152	6	0	152	V1
+0.5	0	Trial153	4	0	153	V1
+0.5	0	Trial154	8	1	154	V1
+0.5	0	Trial155	6	0	155	V1
+0.5	0	Trial156	5	0	156	V1
+0.5	0	Trial157	5	0	157	V1
+0.5	0	Trial158	2	0	158	V1
+0.5	0	Trial159	3	0	159	V1
+0.5	0	Trial160	3	0	160	V1
+0.5	0	Trial161	4	1	161	V1
+0.5	0	Trial162	5	0	162	V1
+0.5	0	Trial163	1	0	163	V1
+0.5	0	Trial164	4	0	164	V1
+0.5	0	Trial165	8	0	165	V1
+0.5	0	Trial166	8	0	166	V1
+0.5	0	Trial167	1	0	167	V1
+0.5	0	Trial168	4	0	168	V1
+0.5	0	Trial169	5	0	169	V1
+0.5	0	Trial170	5	0	170	V1
+0.5	0	Trial171	4	0	171	V1
+0.5	0	Trial172	5	0	172	V1
+0.5	0	Trial173	6	0	173	V1
+0.5	0	Trial174	8	0	174	V1
+0.5	0	Trial175	7	0	175	V1
+0.5	0	Trial176	3	0	176	V1
+0.5	0	Trial177	4	0	177	V1
+0.5	0	Trial178	1	0	178	V1
+0.5	0	Trial179	1	0	179	V1
+0.5	0	Trial180	4	0	180	V1
+0.5	0	Trial181	1	0	181	V1
+0.5	0	Trial182	7	0	182	V1
+0.5	0	Trial183	3	0	183	V1
+0.5	0	Trial184	2	0	184	V1
+0.5	0	Trial185	5	0	185	V1
+0.5	0	Trial186	8	0	186	V1
+0.5	0	Trial187	2	0	187	V1
+0.5	0	Trial188	7	0	188	V1
+0.5	0	Trial189	3	0	189	V1
+0.5	0	Trial190	1	0	190	V1
+0.5	0	Trial191	1	0	191	V1
+0.5	0	Trial192	8	0	192	V1
+0.5	0	Trial193	2	0	193	V1
+0.5	0	Trial194	6	0	194	V1
+0.5	0	Trial195	2	0	195	V1
+0.5	0	Trial196	6	0	196	V1
+0.5	0	Trial197	8	0	197	V1
+0.5	0	Trial198	4	0	198	V1
+0.5	0	Trial199	1	0	199	V1
+0.5	0	Trial200	6	0	200	V1
+0.5	0	Trial201	1	0	201	V1
+0.5	0	Trial202	6	0	202	V1
+0.5	0	Trial203	1	0	203	V1
+0.5	0	Trial204	6	0	204	V1
+0.5	0	Trial205	3	0	205	V1
+0.5	0	Trial206	6	0	206	V1
+0.5	0	Trial207	3	0	207	V1
+0.5	0	Trial208	8	0	208	V1
+0.5	0	Trial209	8	0	209	V1
+0.5	0	Trial210	7	0	210	V1
+0.5	0	Trial211	4	0	211	V1
+0.5	0	Trial212	6	0	212	V1
+0.5	0	Trial213	6	0	213	V1
+0.5	0	Trial214	6	0	214	V1
+0.5	0	Trial215	7	1	215	V1
+0.5	0	Trial216	1	0	216	V1
+0.5	0	Trial217	7	0	217	V1
+0.5	0	Trial218	8	0	218	V1
+0.5	0	Trial219	4	0	219	V1
+0.5	0	Trial220	3	0	220	V1
+0.5	0	Trial221	5	0	221	V1
+0.5	0	Trial222	2	0	222	V1
+0.5	0	Trial223	7	0	223	V1
+0.5	0	Trial224	3	0	224	V1
+0.5	0	Trial225	5	0	225	V1
+0.5	0	Trial226	8	0	226	V1
+0.5	0	Trial227	4	0	227	V1
+0.5	0	Trial228	5	0	228	V1
+0.5	0	Trial229	3	0	229	V1
+0.5	0	Trial230	8	0	230	V1
+0.5	0	Trial231	8	0	231	V1
+0.5	0	Trial232	3	0	232	V1
+0.5	0	Trial233	7	0	233	V1
+0.5	0	Trial234	5	0	234	V1
+0.5	0	Trial235	5	0	235	V1
+0.5	0	Trial236	3	0	236	V1
+0.5	0	Trial237	4	0	237	V1
+0.5	0	Trial238	4	0	238	V1
+0.5	0	Trial239	3	0	239	V1
+0.5	0	Trial240	5	0	240	V1
+0.5	0	Trial241	6	0	241	V1
+0.5	0	Trial242	1	0	242	V1
+0.5	0	Trial243	3	0	243	V1
+0.5	0	Trial244	6	0	244	V1
+0.5	0	Trial245	8	0	245	V1
+0.5	0	Trial246	4	0	246	V1
+0.5	0	Trial247	3	0	247	V1
+0.5	0	Trial248	6	0	248	V1
+0.5	0	Trial249	2	0	249	V1
+0.5	0	Trial250	6	0	250	V1
+0.5	0	Trial251	4	0	251	V1
+0.5	0	Trial252	4	0	252	V1
+0.5	0	Trial253	5	0	253	V1
+0.5	0	Trial254	4	0	254	V1
+0.5	0	Trial255	6	0	255	V1
+0.5	0	Trial256	1	0	256	V1
+0.5	0	Trial257	2	0	257	V1
+0.5	0	Trial258	8	0	258	V1
+0.5	0	Trial259	6	0	259	V1
+0.5	0	Trial260	4	0	260	V1
+0.5	0	Trial261	5	0	261	V1
+0.5	0	Trial262	7	0	262	V1
+0.5	0	Trial263	2	0	263	V1
+0.5	0	Trial264	1	0	264	V1
+0.5	0	Trial265	2	0	265	V1
+0.5	0	Trial266	7	0	266	V1
+0.5	0	Trial267	4	0	267	V1
+0.5	0	Trial268	2	0	268	V1
+0.5	0	Trial269	8	0	269	V1
+0.5	0	Trial270	2	0	270	V1
+0.5	0	Trial271	2	0	271	V1
+0.5	0	Trial272	5	0	272	V1
+0.5	0	Trial273	5	0	273	V1
+0.5	0	Trial274	4	0	274	V1
+0.5	0	Trial275	5	0	275	V1
+0.5	0	Trial276	8	0	276	V1
+0.5	0	Trial277	5	0	277	V1
+0.5	0	Trial278	1	0	278	V1
+0.5	0	Trial279	6	0	279	V1
+0.5	0	Trial280	1	0	280	V1
+0.5	0	Trial281	1	0	281	V1
+0.5	0	Trial282	5	0	282	V1
+0.5	0	Trial283	5	0	283	V1
+0.5	0	Trial284	2	0	284	V1
+0.5	0	Trial285	8	0	285	V1
+0.5	0	Trial286	6	0	286	V1
+0.5	0	Trial287	4	0	287	V1
+0.5	0	Trial288	8	0	288	V1
+0.5	0	Trial289	2	0	289	V1
+0.5	0	Trial290	8	0	290	V1
+0.5	0	Trial291	4	0	291	V1
+0.5	0	Trial292	4	0	292	V1
+0.5	0	Trial293	3	0	293	V1
+0.5	0	Trial294	8	0	294	V1
+0.5	0	Trial295	7	0	295	V1
+0.5	0	Trial296	1	0	296	V1
+0.5	0	Trial297	4	0	297	V1
+0.5	0	Trial298	1	0	298	V1
+0.5	0	Trial299	6	0	299	V1
+0.5	0	Trial300	1	0	300	V1
+0.5	0	Trial301	4	0	301	V1
+0.5	0	Trial302	3	0	302	V1
+0.5	0	Trial303	6	0	303	V1
+0.5	0	Trial304	6	0	304	V1
+0.5	0	Trial305	6	0	305	V1
+0.5	0	Trial306	8	0	306	V1
+0.5	0	Trial307	6	0	307	V1
+0.5	0	Trial308	5	0	308	V1
+0.5	0	Trial309	1	0	309	V1
+0.5	0	Trial310	2	0	310	V1
+0.5	0	Trial311	1	0	311	V1
+0.5	0	Trial312	8	1	312	V1
+0.5	0	Trial313	8	1	313	V1
+0.5	0	Trial314	8	0	314	V1
+0.5	0	Trial315	3	0	315	V1
+0.5	0	Trial316	4	0	316	V1
+0.5	0	Trial317	6	0	317	V1
+0.5	0	Trial318	7	0	318	V1
+0.5	0	Trial319	5	0	319	V1
+0.5	0	Trial320	3	0	320	V1
+0.5	0	Trial321	7	0	321	V1
+0.5	0	Trial322	7	0	322	V1
+0.5	0	Trial323	2	0	323	V1
+0.5	0	Trial324	3	0	324	V1
+0.5	0	Trial325	3	0	325	V1
+0.5	0	Trial326	2	0	326	V1
+0.5	0	Trial327	4	0	327	V1
+0.5	0	Trial328	8	0	328	V1
+0.5	0	Trial329	6	0	329	V1
+0.5	0	Trial330	1	0	330	V1
+0.5	0	Trial331	1	0	331	V1
+0.5	0	Trial332	6	0	332	V1
+0.5	0	Trial333	3	0	333	V1
+0.5	0	Trial334	7	0	334	V1
+0.5	0	Trial335	2	0	335	V1
+0.5	0	Trial336	3	0	336	V1
+0.5	0	Trial337	4	0	337	V1
+0.5	0	Trial338	3	0	338	V1
+0.5	0	Trial339	1	0	339	V1
+0.5	0	Trial340	7	0	340	V1
+0.5	0	Trial341	7	0	341	V1
+0.5	0	Trial342	7	0	342	V1
+0.5	0	Trial343	4	0	343	V1
+0.5	0	Trial344	8	0	344	V1

@@ -13,12 +13,12 @@
     "Delimiter": "|"
   },
   "stimulus_code": {
-    "Description": "Integer from the corresponding entry of trials1.",
+    "Description": "Integer from trials1. Local and global context follow the V1 oddball contrasts in LFP_analyse_figure1.m and DREADDs_LFP_figure_4.m (https://doi.org/10.5281/zenodo.22774180).",
     "Levels": {
       "1": "Redundant",
-      "2": "Deviant",
-      "3": "Undocumented in the Zenodo code key",
-      "4": "Undocumented in the Zenodo code key"
+      "2": "Locally deviant, globally redundant",
+      "3": "Locally redundant, globally deviant",
+      "4": "Locally and globally deviant"
     }
   },
   "rejected": {
@@ -26,6 +26,15 @@
     "Levels": {
       "0": "Not flagged",
       "1": "Exclude this trial per the source threshold criterion"
+    }
+  },
+  "trial_index": {
+    "Description": "One-based row number in the V1 trial matrix (erp1) for this task and session, including flagged trials."
+  },
+  "group": {
+    "Description": "Electrode group shared by all trials within this file.",
+    "Levels": {
+      "V1": "Single bipolar site in mouse primary visual cortex, contacts V1a and V1b."
     }
   }
 }

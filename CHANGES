@@ -1,3 +1,6 @@
+1.0.5	2026-12-26
+  - Link trial indices to one bipolar V1 site in the event and channel tables. Check both tables in the reader. Document oddball conditions from the authors’ analysis scripts and reconcile the V1 cohort with the paper. Preserve all BrainVision files.
+
 1.0.4	2026-12-26
   - Add a reader for single-site V1 epochs with aligned stimulus codes and rejection flags. Explain trial counts and the limits of the refreshed NeuralReport. Preserve the BrainVision files.
 

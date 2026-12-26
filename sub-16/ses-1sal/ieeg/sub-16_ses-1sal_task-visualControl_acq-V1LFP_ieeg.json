@@ -31,5 +31,14 @@
   "ECOGChannelCount": 0,
   "SEEGChannelCount": 0,
   "EpochLength": 1.35,
-  "Description": "One epoch of 1350 samples per trace. Each parallel trace holds one V1 LFP trial from the same bipolar site. Stimulus onset is at sample 501 (one-based). The voltage scale is undocumented."
+  "Description": "One epoch of 1350 samples per trace. Each parallel trace holds one V1 LFP trial from the same bipolar site. Stimulus onset is at sample 501 (one-based). The voltage scale is undocumented.",
+  "EpochLayout": {
+    "BipolarSite": "V1",
+    "NumberOfSites": 1,
+    "Trials": 344,
+    "SamplesPerTrial": 1350,
+    "StimulusSampleIndex": 500,
+    "IndexOrigin": 0,
+    "TrialOrder": "BrainVision channel order matches erp1 row order."
+  }
 }

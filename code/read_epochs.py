@@ -31,11 +31,22 @@ def read_epochs(header):
         raise ValueError("Unexpected V1 storage layout")
     with header.with_name(prefix + "events.tsv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
-    if len(rows) != n:
-        raise ValueError("Expected one event per trial")
+    with header.with_name(prefix + "channels.tsv").open(encoding="utf-8", newline="") as f:
+        channels = list(csv.DictReader(f, delimiter="\t"))
+    layout = info["EpochLayout"]
+    if (layout["NumberOfSites"] != 1 or layout["BipolarSite"] != "V1"
+            or layout["Trials"] != n or layout["SamplesPerTrial"] != 1350
+            or layout["IndexOrigin"] != 0 or layout["StimulusSampleIndex"] != 500):
+        raise ValueError("Unexpected V1 epoch dimensions or stimulus position")
+    if len(rows) != n or len(channels) != n:
+        raise ValueError("Expected one event and one storage row per trial")
     for i, row in enumerate(rows, 1):
         name, _, resolution, unit = fields[f"Ch{i}"].split(",")
-        if (name != row["channel"] or float(row["onset"]) != 0.5
+        channel = channels[i - 1]
+        if (channel["name"] != name or channel["type"] != "MISC"
+                or channel["group"] != "V1" or row["group"] != "V1"
+                or int(row["trial_index"]) != i or int(channel["trial_index"]) != i
+                or name != row["channel"] or float(row["onset"]) != 0.5
                 or float(resolution) != 0.1 or unit != "n/a"
                 or row["rejected"] not in ("0", "1")):
             raise ValueError(f"Unexpected metadata for trace {i}")

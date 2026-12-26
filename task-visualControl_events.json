@@ -31,5 +31,14 @@
       "0": "Not flagged",
       "1": "Exclude this trial per the source threshold criterion"
     }
+  },
+  "trial_index": {
+    "Description": "One-based row number in the V1 trial matrix (erp1) for this task and session, including flagged trials."
+  },
+  "group": {
+    "Description": "Electrode group shared by all trials within this file.",
+    "Levels": {
+      "V1": "Single bipolar site in mouse primary visual cortex, contacts V1a and V1b."
+    }
   }
 }

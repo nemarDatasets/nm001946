@@ -2,7 +2,7 @@
   "Name": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "License": "CC-BY-4.0",
   "Authors": [
     "Hamm, Jordan"
@@ -25,6 +25,7 @@
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1016/j.celrep.2026.118151"
+    "https://doi.org/10.1016/j.celrep.2026.118151",
+    "https://doi.org/10.5281/zenodo.22774180"
   ]
 }

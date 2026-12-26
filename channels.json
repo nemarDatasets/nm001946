@@ -1,0 +1,12 @@
+{
+  "Description": "Parallel trial traces from the same bipolar V1 site. Each row represents a separate 1.35-second epoch.",
+  "trial_index": {
+    "Description": "One-based row number in the V1 trial matrix (erp1) for this task and session, including flagged trials."
+  },
+  "group": {
+    "Description": "Electrode group shared by all trials within this file.",
+    "Levels": {
+      "V1": "Single bipolar site in mouse primary visual cortex, contacts V1a and V1b."
+    }
+  }
+}
