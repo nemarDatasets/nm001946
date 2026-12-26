@@ -15,15 +15,33 @@ All 66 MATLAB files contribute their V1 voltage matrix (`erp1`). The source file
 - `task-visualControl` identifies the 33 control runs (`controlrun`, random grating orientations). `task-visualOddball` identifies the 33 test runs (`testrun`, oddball sequences).
 - `ieeg` indicates intracortical acquisition. `acq-V1LFP` identifies the V1 local field potential.
 
-The export omits ACa voltage, time-frequency arrays and axes, locomotion signals, trial rejection flags and stimulus identities. It excludes the MATLAB containers and separate imaging data. Marker files contain no trial events. Trials flagged upstream remain in the matrices. Consult the source `rej` and `trials1` arrays for exclusions and stimulus codes before analysis.
+The export also includes the stimulus identities (`trials1`) and threshold flags (`rej`) for each matrix. It omits ACa voltage, time-frequency arrays and axes, locomotion signals, MATLAB containers and the separate imaging dataset.
 
 ## Reading a matrix
 
 The paper describes a bipolar V1 electrode and a Warner Instruments DP-304A differential amplifier (0–500 Hz, gain 1,000), with Digitimer D400 mains noise cancellation. The electrode tables describe the two contacts as V1a and V1b without assigning polarity. Individual contact coordinates and sizes are unavailable.
 
-Acquisition and export both use 1000 Hz. Each trace spans 1,350 samples from −500 ms to just before +850 ms relative to stimulus onset. Sample 501 in one-based indexing is time zero. Correcting the BrainVision sampling interval to 1,000 microseconds required no resampling. The header resolution of 0.1 reverses the export scaling. The inherited µV label is a file convention. The Zenodo variable definitions do not establish the voltage unit, so verify calibration before quantitative use.
+Acquisition and export both use 1000 Hz. Each trace spans 1,350 samples from −500 ms to just before +850 ms relative to stimulus onset. Sample 501 in one-based indexing is time zero. Correcting the BrainVision sampling interval to 1,000 microseconds required no resampling. The header resolution of 0.1 reverses the export scaling. Neither Zenodo nor the paper establishes the physical voltage unit of the stored matrix. The headers and channel tables therefore use `n/a`. Do not interpret the values as calibrated microvolts.
 
-Each file has one uninterrupted block (`RecordingType` is `continuous`) holding 344, 348 or 350 parallel trial traces. The source is epoched. `Trial001` onward follows the row order of `erp1`. The channel tables mark these traces as MISC. NeuralReport measures file readability and reports the sum of the 66 block lengths (89.1 seconds). That total does not measure the time mice spent in the experiment. The original parallel layout remains pending confirmation of how to represent animal LFP trials.
+Each file holds 344, 348 or 350 parallel epochs from a single site. The sidecars describe these data as epoched with an epoch length of 1.35 seconds. The MISC entries in the channel table identify storage rows, one per trial in the original order of `erp1`. NeuralReport counts these rows as channels and sums the 66 file lengths (89.1 seconds). Summing the durations of all 22,900 trial windows gives 8.5875 hours. Neither total measures elapsed experiment time.
+
+To recover a trials-by-samples matrix from one downloaded BrainVision data file, use the following Python function. It applies the header resolution once and returns stimulus-relative times in seconds.
+
+```python
+import numpy as np
+
+def read_trials(eeg_path):
+    samples = np.fromfile(eeg_path, dtype="<f4").reshape(1350, -1)
+    return samples.T.astype(float) * 0.1, (np.arange(1350) - 500) / 1000
+```
+
+## Trial annotations
+
+Each `events.tsv` row marks a stimulus onset on the trace named in `channel`. Match it to `name` in the corresponding `channels.tsv`. The shared onset of 0.5 seconds is relative to each trial window. Zero duration marks a point event. Stimulus offsets and absolute experiment times are unavailable in these tables. The BrainVision marker files are empty of events.
+
+- `rejected` repeats the source threshold flag. Exclude the 1,109 traces marked 1 when applying that criterion. All traces remain in the files.
+- `stimulus_code` preserves the integer in `trials1`. For controls, codes 1 through 8 denote 90°, 0°, 22.5°, 67.5°, 45°, 135°, 157.5° and 112.5°, respectively. For oddball runs, Zenodo defines 1 as redundant and 2 as deviant. The matrices also contain 198 entries each for codes 3 and 4. Their meanings are undocumented in the record.
+- The article describes 250-trial trains in its standard oddball protocol. The counts here follow the deposited matrices. No sequence boundaries were inferred from the article.
 
 ## Animal ethics
 

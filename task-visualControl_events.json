@@ -1,0 +1,35 @@
+{
+  "Description": "One stimulus onset for each parallel trial trace. Times refer to the start of each epoch.",
+  "onset": {
+    "Description": "Stimulus onset relative to the first sample of this trace.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Zero denotes an onset marker. Stimulus offsets are not encoded.",
+    "Units": "s"
+  },
+  "channel": {
+    "Description": "Trial trace in the BrainVision header and channels table.",
+    "Delimiter": "|"
+  },
+  "stimulus_code": {
+    "Description": "Integer from the corresponding entry of trials1.",
+    "Levels": {
+      "1": "90 degrees",
+      "2": "0 degrees",
+      "3": "22.5 degrees",
+      "4": "67.5 degrees",
+      "5": "45 degrees",
+      "6": "135 degrees",
+      "7": "157.5 degrees",
+      "8": "112.5 degrees"
+    }
+  },
+  "rejected": {
+    "Description": "Threshold flag from rej. Flagged traces are still present.",
+    "Levels": {
+      "0": "Not flagged",
+      "1": "Exclude this trial per the source threshold criterion"
+    }
+  }
+}

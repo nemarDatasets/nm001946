@@ -5,7 +5,7 @@
   "SamplingFrequency": 1000,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 1.35,
-  "RecordingType": "continuous",
+  "RecordingType": "epoched",
   "EEGChannelCount": 0,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
@@ -14,7 +14,7 @@
   "TriggerChannelCount": 0,
   "ManufacturersModelName": "DP-304A",
   "TaskDescription": "The mouse viewed an oddball sequence of oriented gratings (testrun).",
-  "RecordingDescription": "One 1.35 s block of parallel V1 LFP trials from erp1. Each MISC trace is a separate trial. The stimulus occurs 0.5 s after the start of every trace.",
+  "RecordingDescription": "One epoch of 1350 samples per trace. Each parallel trace holds one V1 LFP trial from the same bipolar site. Stimulus onset is at sample 501 (one-based). The voltage scale is undocumented.",
   "HardwareFilters": {
     "Amplifier": {
       "HighpassHz": 0,
@@ -29,5 +29,7 @@
   "iEEGPlacementScheme": "Bipolar electrode implanted in mouse primary visual cortex (V1)",
   "iEEGElectrodeGroups": "One bipolar V1 electrode. MISC rows represent trials from this site.",
   "ECOGChannelCount": 0,
-  "SEEGChannelCount": 0
+  "SEEGChannelCount": 0,
+  "EpochLength": 1.35,
+  "Description": "One epoch of 1350 samples per trace. Each parallel trace holds one V1 LFP trial from the same bipolar site. Stimulus onset is at sample 501 (one-based). The voltage scale is undocumented."
 }

@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
   "description": "This derivative dataset provides trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation with control and oddball grating sequences. Data from 21 mice across 33 sessions, including saline and DCZ DREADDs conditions, are exported in BrainVision format with trials stored in parallel. It accompanies the research article 'Anterior cingulate feedback facilitates rapid global context modulation in primary visual cortex' (Peterka et al., Cell Reports, 2026), which examines how global context rapidly shapes sensory responses in V1.",
-  "methods_description": "LFPs were recorded from a bipolar V1 electrode using a Warner Instruments DP-304A differential amplifier (0-500 Hz, gain 1,000) with Digitimer D400 mains noise cancellation, sampled at 1000 Hz. Each trial spans 1.35 s (-500 to +850 ms relative to stimulus onset). Voltage matrices were exported to BrainVision with pybv.",
+  "methods_description": "LFPs were recorded from a bipolar V1 electrode using a Warner Instruments DP-304A differential amplifier (0-500 Hz, gain 1,000) with Digitimer D400 mains noise cancellation, sampled at 1000 Hz. Each trial spans 1.35 s (-500 to +850 ms relative to stimulus onset). Each parallel BrainVision trace represents one epoch at the same bipolar site. The physical voltage unit is unknown. Event tables identify stimulus codes and trial rejection flags.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {

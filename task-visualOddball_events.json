@@ -1,0 +1,31 @@
+{
+  "Description": "One stimulus onset for each parallel trial trace. Times refer to the start of each epoch.",
+  "onset": {
+    "Description": "Stimulus onset relative to the first sample of this trace.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Zero denotes an onset marker. Stimulus offsets are not encoded.",
+    "Units": "s"
+  },
+  "channel": {
+    "Description": "Trial trace in the BrainVision header and channels table.",
+    "Delimiter": "|"
+  },
+  "stimulus_code": {
+    "Description": "Integer from the corresponding entry of trials1.",
+    "Levels": {
+      "1": "Redundant",
+      "2": "Deviant",
+      "3": "Undocumented in the Zenodo code key",
+      "4": "Undocumented in the Zenodo code key"
+    }
+  },
+  "rejected": {
+    "Description": "Threshold flag from rej. Flagged traces are still present.",
+    "Levels": {
+      "0": "Not flagged",
+      "1": "Exclude this trial per the source threshold criterion"
+    }
+  }
+}

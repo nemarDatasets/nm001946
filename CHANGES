@@ -1,3 +1,6 @@
+1.0.3	2026-12-26
+  - Describe the 1.35 s epochs and mark voltage units as unknown in the BrainVision headers and channel tables. Add trial stimulus codes and rejection flags from Zenodo 10.5281/zenodo.21517243. Preserve the parallel traces and signal bytes.
+
 1.0.2	2026-12-26
   - Group 66 V1 matrices by 21 mice and 33 sessions. Label intracortical V1 LFP, visual control and oddball files. Identify the bipolar contacts. Correct the sampling interval to 1 ms, describe bipolar acquisition and refresh NeuralReport. Signal values and trial layout are unchanged.
 
