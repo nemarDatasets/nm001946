@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
   "description": "Trial-aligned local field potentials (LFPs) recorded from a bipolar electrode in mouse primary visual cortex (V1) during visual stimulation, exported in BIDS iEEG format with BrainVision files. The recordings cover control runs (random grating orientations) and oddball sequences, from 21 mice across 33 sessions, including DREADD experiments with saline or deschloroclozapine. The dataset supports analysis of how global context shapes sensory responses in V1.",
-  "methods_description": "V1 LFPs were recorded with a bipolar electrode and a Warner Instruments DP-304A differential amplifier (0–500 Hz, gain 1,000), with Digitimer D400 mains noise cancellation, at 1000 Hz. Each trial is a 1.35-second epoch from -500 ms to 850 ms relative to stimulus onset. Control runs used random grating orientations and test runs used oddball sequences. Trials were exported as BrainVision files with stimulus codes and threshold rejection flags.",
+  "methods_description": "V1 LFPs were recorded with a bipolar electrode and a Warner Instruments DP-304A differential amplifier (0–500 Hz, gain 1,000), with Digitimer D400 mains noise cancellation, at 1000 Hz. Each trial is a 1.35-second epoch from -500 ms to 850 ms relative to stimulus onset. Control runs used random grating orientations and test runs used oddball sequences. Trials were exported as BrainVision files with stimulus codes and threshold rejection flags. Each BrainVision file stores trials in parallel from one bipolar V1 site. Trial indices in the event and channel tables follow the source matrix row order. The amplitude unit is unknown.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -102,9 +102,6 @@
     ".vhdr",
     ".vmrk",
     ".yml"
-  ],
-  "sizes": [
-    "119 MB (134 files)"
   ],
   "source_hash": "3a66759e72e7367de9081273aba44b4dd3cd5acaf5d620659aa2a26f6933dee0"
 }
