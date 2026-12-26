@@ -72,9 +72,6 @@
   "modalities": [
     "ieeg"
   ],
-  "sizes": [
-    "119 MB (134 files)"
-  ],
   "formats": [
     ".eeg",
     ".html",
