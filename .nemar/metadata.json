@@ -1,8 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
-  "description": "Trial-aligned intracortical V1 local field potentials from 21 mice during visual stimulation. The 66 BrainVision matrices cover 33 sessions, each with a control and an oddball run. Each parallel trace is a 1.35-second trial sampled at 1,000 Hz. The source does not establish the physical voltage unit.",
+  "description": "Trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation, exported as BrainVision files in a BIDS derivative. The data cover 21 mice across 33 sessions, with control (random grating orientations) and oddball sequence conditions, including pre-treatment sessions and DREADD animals given saline or deschloroclozapine. The derivative supports analysis of how global context shapes sensory responses in V1.",
+  "methods_description": "Bipolar V1 LFP was recorded with a Warner Instruments DP-304A differential amplifier (0-500 Hz, gain 1,000) and Digitimer D400 mains noise cancellation, at 1,000 Hz. Each trial trace spans 1,350 samples from -500 ms to just before +850 ms relative to stimulus onset. Epoched voltage matrices were exported with pybv to BrainVision format with trials stored in parallel.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,7 +28,9 @@
       "term": "local field potential"
     },
     {
-      "term": "primary visual cortex"
+      "term": "Primary Visual Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000087642"
     },
     {
       "term": "mouse"
@@ -36,13 +39,13 @@
       "term": "oddball paradigm"
     },
     {
-      "term": "DREADDs"
+      "term": "DREADD"
     },
     {
-      "term": "visual stimulation"
+      "term": "intracranial recording"
     },
     {
-      "term": "electrophysiology"
+      "term": "global context"
     },
     {
       "term": "chemogenetics"
@@ -71,7 +74,7 @@
     }
   ],
   "resource_type_general": "Dataset",
-  "resource_type_specific": "Mouse V1 local field potential trial matrices",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
@@ -85,6 +88,8 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "LFPs were recorded from mouse V1 with a Warner Instruments DP-304A differential amplifier at 1,000 Hz. Each matrix contains 344 to 350 trial traces of 1,350 samples, spanning -500 to +850 ms relative to stimulus onset. Conditions were a control run with random grating orientations and a test run with oddball sequences. Voltage matrices were scaled by ten and exported as float32 BrainVision files.",
-  "source_hash": "b7755fba52d67cc9b00e018facff8e7e88f6ea6498d670fea6f0c44dd492d739"
+  "sizes": [
+    "119 MB (134 files)"
+  ],
+  "source_hash": "650bdc8a7d52706fa5c5087249d943efc558010d17ac10e4238150e5fcc536a7"
 }
