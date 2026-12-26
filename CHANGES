@@ -1,2 +1,5 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-26
+  - Document mouse visual stimulation, trial matrices, acquisition hardware, animal approval and limitations of the legacy EEG layout. Pin Zenodo release 1 (10.5281/zenodo.21517243).
+
+1.0.0	2026-12-17
   - Initial BIDS conversion from 10.5281/zenodo.21517243.

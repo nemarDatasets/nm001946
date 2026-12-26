@@ -1,345 +1,345 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-Ch1	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch2	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch3	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch5	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch6	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch7	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch8	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch9	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch10	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch11	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch12	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch13	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch14	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch15	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch16	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch17	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch18	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch19	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch20	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch21	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch22	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch23	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch24	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch25	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch26	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch27	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch28	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch29	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch30	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch31	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch32	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch33	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch34	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch35	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch36	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch37	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch38	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch39	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch40	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch41	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch42	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch43	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch44	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch45	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch46	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch47	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch48	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch49	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch50	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch51	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch52	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch53	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch54	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch55	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch56	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch57	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch58	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch59	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch60	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch61	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch62	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch63	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch64	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch65	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch66	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch67	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch68	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch69	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch70	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch71	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch72	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch73	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch74	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch75	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch76	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch77	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch78	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch79	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch80	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch81	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch82	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch83	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch84	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch85	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch86	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch87	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch88	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch89	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch90	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch91	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch92	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch93	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch94	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch95	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch96	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch97	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch98	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch99	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch100	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch101	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch102	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch103	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch104	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch105	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch106	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch107	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch108	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch109	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch110	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch111	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch112	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch113	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch114	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch115	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch116	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch117	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch118	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch119	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch120	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch121	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch122	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch123	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch124	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch125	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch126	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch127	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch128	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch129	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch130	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch131	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch132	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch133	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch134	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch135	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch136	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch137	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch138	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch139	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch140	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch141	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch142	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch143	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch144	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch145	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch146	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch147	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch148	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch149	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch150	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch151	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch152	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch153	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch154	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch155	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch156	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch157	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch158	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch159	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch160	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch161	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch162	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch163	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch164	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch165	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch166	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch167	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch168	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch169	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch170	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch171	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch172	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch173	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch174	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch175	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch176	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch177	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch178	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch179	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch180	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch181	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch182	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch183	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch184	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch185	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch186	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch187	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch188	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch189	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch190	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch191	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch192	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch193	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch194	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch195	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch196	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch197	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch198	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch199	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch200	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch201	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch202	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch203	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch204	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch205	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch206	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch207	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch208	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch209	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch210	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch211	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch212	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch213	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch214	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch215	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch216	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch217	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch218	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch219	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch220	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch221	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch222	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch223	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch224	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch225	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch226	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch227	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch228	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch229	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch230	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch231	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch232	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch233	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch234	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch235	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch236	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch237	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch238	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch239	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch240	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch241	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch242	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch243	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch244	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch245	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch246	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch247	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch248	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch249	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch250	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch251	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch252	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch253	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch254	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch255	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch256	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch257	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch258	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch259	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch260	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch261	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch262	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch263	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch264	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch265	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch266	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch267	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch268	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch269	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch270	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch271	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch272	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch273	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch274	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch275	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch276	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch277	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch278	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch279	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch280	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch281	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch282	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch283	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch284	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch285	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch286	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch287	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch288	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch289	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch290	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch291	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch292	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch293	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch294	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch295	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch296	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch297	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch298	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch299	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch300	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch301	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch302	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch303	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch304	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch305	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch306	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch307	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch308	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch309	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch310	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch311	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch312	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch313	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch314	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch315	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch316	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch317	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch318	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch319	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch320	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch321	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch322	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch323	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch324	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch325	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch326	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch327	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch328	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch329	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch330	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch331	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch332	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch333	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch334	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch335	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch336	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch337	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch338	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch339	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch340	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch341	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch342	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch343	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-Ch344	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+Ch1	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch2	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch3	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch4	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch5	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch6	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch7	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch8	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch9	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch10	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch11	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch12	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch13	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch14	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch15	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch16	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch17	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch18	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch19	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch20	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch21	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch22	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch23	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch24	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch25	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch26	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch27	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch28	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch29	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch30	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch31	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch32	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch33	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch34	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch35	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch36	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch37	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch38	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch39	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch40	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch41	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch42	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch43	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch44	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch45	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch46	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch47	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch48	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch49	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch50	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch51	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch52	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch53	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch54	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch55	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch56	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch57	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch58	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch59	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch60	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch61	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch62	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch63	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch64	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch65	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch66	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch67	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch68	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch69	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch70	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch71	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch72	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch73	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch74	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch75	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch76	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch77	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch78	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch79	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch80	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch81	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch82	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch83	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch84	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch85	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch86	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch87	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch88	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch89	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch90	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch91	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch92	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch93	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch94	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch95	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch96	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch97	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch98	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch99	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch100	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch101	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch102	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch103	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch104	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch105	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch106	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch107	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch108	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch109	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch110	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch111	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch112	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch113	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch114	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch115	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch116	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch117	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch118	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch119	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch120	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch121	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch122	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch123	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch124	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch125	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch126	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch127	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch128	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch129	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch130	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch131	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch132	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch133	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch134	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch135	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch136	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch137	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch138	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch139	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch140	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch141	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch142	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch143	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch144	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch145	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch146	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch147	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch148	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch149	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch150	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch151	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch152	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch153	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch154	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch155	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch156	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch157	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch158	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch159	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch160	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch161	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch162	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch163	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch164	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch165	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch166	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch167	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch168	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch169	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch170	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch171	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch172	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch173	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch174	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch175	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch176	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch177	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch178	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch179	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch180	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch181	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch182	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch183	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch184	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch185	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch186	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch187	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch188	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch189	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch190	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch191	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch192	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch193	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch194	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch195	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch196	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch197	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch198	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch199	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch200	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch201	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch202	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch203	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch204	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch205	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch206	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch207	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch208	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch209	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch210	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch211	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch212	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch213	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch214	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch215	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch216	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch217	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch218	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch219	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch220	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch221	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch222	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch223	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch224	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch225	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch226	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch227	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch228	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch229	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch230	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch231	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch232	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch233	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch234	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch235	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch236	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch237	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch238	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch239	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch240	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch241	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch242	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch243	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch244	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch245	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch246	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch247	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch248	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch249	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch250	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch251	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch252	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch253	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch254	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch255	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch256	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch257	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch258	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch259	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch260	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch261	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch262	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch263	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch264	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch265	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch266	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch267	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch268	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch269	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch270	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch271	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch272	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch273	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch274	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch275	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch276	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch277	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch278	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch279	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch280	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch281	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch282	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch283	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch284	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch285	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch286	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch287	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch288	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch289	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch290	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch291	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch292	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch293	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch294	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch295	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch296	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch297	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch298	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch299	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch300	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch301	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch302	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch303	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch304	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch305	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch306	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch307	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch308	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch309	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch310	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch311	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch312	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch313	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch314	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch315	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch316	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch317	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch318	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch319	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch320	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch321	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch322	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch323	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch324	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch325	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch326	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch327	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch328	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch329	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch330	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch331	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch332	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch333	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch334	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch335	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch336	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch337	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch338	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch339	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch340	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch341	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch342	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch343	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a
+Ch344	MISC	µV	n/a	n/a	V1 LFP trial trace stored as a parallel row	250.0	n/a	n/a

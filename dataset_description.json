@@ -1,19 +1,30 @@
 {
   "Name": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
   "Authors": [
     "Hamm, Jordan"
   ],
   "SourceDatasets": [
     {
-      "URL": "https://doi.org/10.5281/zenodo.21517243",
+      "URL": "https://zenodo.org/records/21517243",
+      "DOI": "10.5281/zenodo.21517243",
       "Version": "1"
     }
   ],
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "Experiments were carried out under the guidance and supervision of the Georgia State University (GSU) Division of Animal Resources (protocol number A21066) and the Nathan S. Kline Institute (NKI) Division of Animal Resources (protocol number AP2024-753-NKI). All procedures were approved via Institutional Animal Care and Use Committees (IACUCs) at GSU and NKI."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "pybv",
+      "Version": "0.8.1",
+      "Description": "BrainVision export of trial matrices. See README for limitations of the legacy layout."
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.celrep.2026.118151"
   ]
 }
