@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
-  "description": "This BIDS derivative contains trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation with control (random grating orientations) and oddball sequences. Data from 21 mice across 33 sessions, including DREADDs mice given saline or deschloroclozapine, are exported as BrainVision files with trials stored in parallel, together with stimulus codes and threshold-based rejection flags. It accompanies a study of how global context rapidly shapes sensory responses in V1.",
-  "methods_description": "LFPs were acquired from a bipolar V1 electrode using a Warner Instruments DP-304A differential amplifier (0-500 Hz, gain 1,000) with Digitimer D400 mains noise cancellation, at 1000 Hz. Each trial spans 1.35 s (-500 ms to +850 ms relative to stimulus onset). Voltage matrices were matched to the source Zenodo files by SHA-256 hashing and exported to BrainVision format with pybv.",
+  "description": "This derivative dataset provides trial-aligned local field potentials (LFPs) from mouse primary visual cortex (V1) recorded during visual stimulation with control (random grating orientation) and oddball sequences. It covers 21 mice across 33 sessions, including DREADD animals tested under saline and deschloroclozapine conditions. Trials are stored as parallel 1.35-second epochs from a single bipolar site in BrainVision format with BIDS iEEG metadata, stimulus codes and rejection flags.",
+  "methods_description": "Bipolar V1 LFPs were recorded with a Warner Instruments DP-304A differential amplifier (0-500 Hz, gain 1,000) and Digitimer D400 mains noise cancellation, sampled at 1000 Hz. Each trial spans -500 ms to just before +850 ms relative to stimulus onset. Voltage matrices were exported to BrainVision format with pybv and matched to source files by SHA-256 hashes.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,13 +36,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000087642"
     },
     {
-      "term": "oddball paradigm"
-    },
-    {
       "term": "mouse"
     },
     {
-      "term": "DREADD chemogenetics"
+      "term": "oddball paradigm"
+    },
+    {
+      "term": "DREADD"
+    },
+    {
+      "term": "contextual modulation"
     }
   ],
   "related_identifiers": [
@@ -77,10 +80,14 @@
     ".html",
     ".json",
     ".md",
+    ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "95d40bc7ff7008e9ee4bea47cd706141c77178ddf33e384fd745c60bd5a47b46"
+  "sizes": [
+    "119 MB (134 files)"
+  ],
+  "source_hash": "3521665d79e348e166a6730770655d9d7599923b4c4aa15097714e834e1ca232"
 }
