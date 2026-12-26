@@ -1,3 +1,6 @@
+1.0.4	2026-12-26
+  - Add a reader for single-site V1 epochs with aligned stimulus codes and rejection flags. Explain trial counts and the limits of the refreshed NeuralReport. Preserve the BrainVision files.
+
 1.0.3	2026-12-26
   - Describe the 1.35 s epochs and mark voltage units as unknown in the BrainVision headers and channel tables. Add trial stimulus codes and rejection flags from Zenodo 10.5281/zenodo.21517243. Preserve the parallel traces and signal bytes.
 

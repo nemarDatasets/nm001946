@@ -31,15 +31,25 @@ Acquisition and export both use 1000 Hz. Each trace spans 1,350 samples from −
 
 Each file holds 344, 348 or 350 parallel epochs from a single site. The sidecars describe these data as epoched with an epoch length of 1.35 seconds. The MISC entries in the channel table identify storage rows, one per trial in the original order of `erp1`. NeuralReport counts these rows as channels and sums the 66 file lengths (89.1 seconds). Summing the durations of all 22,900 trial windows gives 8.5875 hours. Neither total measures elapsed experiment time.
 
-To recover a trials-by-samples matrix from one downloaded BrainVision data file, use the following Python function. It applies the header resolution once and returns stimulus-relative times in seconds.
+### Load one bipolar channel per epoch
+
+[The Python reader](code/read_epochs.py) returns an array with axes **trial × bipolar site × time**. The middle dimension is always 1. It checks the header against the event rows and applies the header resolution once. It requires Python 3.9 or later and NumPy. From the dataset root with recording content downloaded, run
 
 ```python
-import numpy as np
+from pathlib import Path
+import sys
 
-def read_trials(eeg_path):
-    samples = np.fromfile(eeg_path, dtype="<f4").reshape(1350, -1)
-    return samples.T.astype(float) * 0.1, (np.arange(1350) - 500) / 1000
+sys.path.insert(0, "code")
+from read_epochs import read_epochs
+
+header = next(Path(".").glob("sub-*/ses-*/ieeg/*_ieeg.vhdr"))
+epochs, seconds, codes, rejected = read_epochs(header)
+print(epochs.shape, seconds[500])  # (number of trials, 1, 1350), 0.0
+accepted = epochs[~rejected]
+accepted_codes = codes[~rejected]
 ```
+
+The reader preserves the trial order and leaves the files unchanged. Applying the source rejection flags across the dataset retains 21,791 epochs. Use the original event rows for trial counts. NeuralReport's light analysis uses a subject subset and interprets the stored rows as channels. Its channel metrics cannot assess electrode quality here.
 
 ## Trial annotations
 

@@ -6,3 +6,4 @@ derivatives/neuralreport/** annex.largefiles=nothing
 CHANGES annex.largefiles=nothing
 LICENSE annex.largefiles=nothing
 *.vhdr annex.largefiles=nothing
+code/*.py annex.largefiles=nothing
