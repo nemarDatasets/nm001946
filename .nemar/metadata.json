@@ -71,7 +71,7 @@
     }
   ],
   "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
+  "resource_type_specific": "Mouse V1 local field potential trial matrices",
   "modalities": [
     "eeg"
   ],
