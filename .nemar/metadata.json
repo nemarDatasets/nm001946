@@ -1,6 +1,10 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
+  "description": "Trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation, derived from a Zenodo release (Hamm, 10.5281/zenodo.21517243) related to a study of global context effects on sensory responses. The derivative holds 66 exported V1 voltage matrices from 21 mice, covering control (random grating orientations) and oddball sequence conditions, in pre and DREADDs groups. Trials are stored in parallel in a legacy BrainVision layout, so the files do not represent continuous EEG. The file headers encode 250 Hz, whereas acquisition was at 1,000 Hz, so software-reported durations do not match the 1.35 s trial window. The header labels amplitudes in µV, but the source variable definitions give no voltage unit, so physical calibration should be verified before quantitative use.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Hamm, Jordan": {
       "orcid": "0000-0002-9868-6121",
@@ -18,6 +22,32 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "primary visual cortex"
+    },
+    {
+      "term": "mouse"
+    },
+    {
+      "term": "oddball paradigm"
+    },
+    {
+      "term": "DREADDs"
+    },
+    {
+      "term": "visual stimulation"
+    },
+    {
+      "term": "electrophysiology"
+    },
+    {
+      "term": "chemogenetics"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.21517243",
@@ -33,16 +63,18 @@
       "identifier": "https://nemar.org/dataset/nm001946",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.celrep.2026.118151",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "119 MB (134 files)"
   ],
@@ -53,28 +85,9 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Local field potential (LFP) recordings associated with the study 'Global context rapidly shapes sensory responses in V1'. The dataset comprises 66 raw recording files totaling roughly 0.1 hours of data, redistributed in BIDS format from a public Zenodo deposit.",
-  "keywords": [
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "LFP"
-    },
-    {
-      "term": "primary visual cortex"
-    },
-    {
-      "term": "electrophysiology"
-    },
-    {
-      "term": "global context"
-    },
-    {
-      "term": "sensory processing"
-    }
-  ],
-  "source_hash": "e94e9522869cc8673129914fdcb827997cd28157a701417ff363b93ebae60bef"
+  "methods_description": "LFPs were recorded from mouse V1 with a Warner Instruments DP-304A differential amplifier at 1,000 Hz. Each matrix contains 344 to 350 trial traces of 1,350 samples, spanning -500 to +850 ms relative to stimulus onset. Conditions were a control run with random grating orientations and a test run with oddball sequences. Voltage matrices were scaled by ten and exported as float32 BrainVision files.",
+  "source_hash": "b7755fba52d67cc9b00e018facff8e7e88f6ea6498d670fea6f0c44dd492d739"
 }
