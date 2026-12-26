@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
-  "description": "Trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation, derived from a Zenodo release (Hamm, 10.5281/zenodo.21517243) related to a study of global context effects on sensory responses. The derivative holds 66 exported V1 voltage matrices from 21 mice, covering control (random grating orientations) and oddball sequence conditions, in pre and DREADDs groups. Trials are stored in parallel in a legacy BrainVision layout, so the files do not represent continuous EEG. The file headers encode 250 Hz, whereas acquisition was at 1,000 Hz, so software-reported durations do not match the 1.35 s trial window. The header labels amplitudes in µV, but the source variable definitions give no voltage unit, so physical calibration should be verified before quantitative use.",
+  "description": "Trial-aligned intracortical V1 local field potentials from 21 mice during visual stimulation. The 66 BrainVision matrices cover 33 sessions, each with a control and an oddball run. Each parallel trace is a 1.35-second trial sampled at 1,000 Hz. The source does not establish the physical voltage unit.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -73,10 +73,7 @@
   "resource_type_general": "Dataset",
   "resource_type_specific": "Mouse V1 local field potential trial matrices",
   "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "119 MB (134 files)"
+    "ieeg"
   ],
   "formats": [
     ".eeg",

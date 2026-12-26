@@ -1,3 +1,6 @@
+1.0.2	2026-12-26
+  - Group 66 V1 matrices by 21 mice and 33 sessions. Label intracortical V1 LFP, visual control and oddball files. Identify the bipolar contacts. Correct the sampling interval to 1 ms, describe bipolar acquisition and refresh NeuralReport. Signal values and trial layout are unchanged.
+
 1.0.1	2026-12-26
   - Document mouse visual stimulation, trial matrices, acquisition hardware, animal approval and limitations of the legacy EEG layout. Pin Zenodo release 1 (10.5281/zenodo.21517243).
 

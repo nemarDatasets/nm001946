@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "The paper specifies a stereotaxic V1 target relative to lambda in mice. Individual contact coordinates were not deposited. V1a and V1b denote the two contacts of the bipolar electrode without assigning polarity."
+}

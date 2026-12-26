@@ -2,7 +2,7 @@
   "Name": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC-BY-4.0",
   "Authors": [
     "Hamm, Jordan"
@@ -21,7 +21,7 @@
     {
       "Name": "pybv",
       "Version": "0.8.1",
-      "Description": "BrainVision export of trial matrices. See README for limitations of the legacy layout."
+      "Description": "BrainVision export of epoched V1 LFP voltage matrices with trials in parallel. The sampling interval was corrected to 1000 microseconds without resampling."
     }
   ],
   "ReferencesAndLinks": [

@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "Legacy file identifier for one exported trial matrix. Several matrices originate from the same mouse. These identifiers do not count independent animals."
+    "Description": "One mouse, grouped across visual conditions and, where applicable, both drug sessions."
   },
   "species": {
     "Description": "Scientific name of the animal species."

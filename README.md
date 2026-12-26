@@ -1,29 +1,29 @@
 # LFP data for "Global context rapidly shapes sensory responses in V1"
 
-This derivative contains trial-aligned local field potentials (LFPs) from mouse primary visual cortex (V1) during visual stimulation. The current BrainVision layout stores trials in parallel as if they were channels. It cannot be interpreted as continuous scalp EEG or used to estimate recording hours.
+This derivative contains trial-aligned local field potentials (LFPs) from mouse primary visual cortex (V1) during visual stimulation. Each BrainVision file stores trials side by side. Read each trace as one 1.35-second trial from a single bipolar site. Counting traces as independent electrodes or concatenating them as uninterrupted experimental time would give misleading results.
 
 ## Source
 
-Jordan Hamm, Zenodo release 1, [10.5281/zenodo.21517243](https://doi.org/10.5281/zenodo.21517243). The [dataset record](https://zenodo.org/records/21517243) supplies the file inventory and variable definitions. The data are licensed under CC BY 4.0 (see LICENSE). The [Cell Reports article](https://doi.org/10.1016/j.celrep.2026.118151) describes the experiments and acquisition.
+Jordan Hamm, [Zenodo release 1](https://zenodo.org/records/21517243), DOI [10.5281/zenodo.21517243](https://doi.org/10.5281/zenodo.21517243). The source and this derivative are licensed under CC BY 4.0 (see LICENSE). The [Cell Reports paper](https://doi.org/10.1016/j.celrep.2026.118151) describes the experiment, animal care and acquisition.
 
-## What the export contains
+## Scope and labels
 
-All 66 MATLAB files contribute their V1 voltage matrix (`erp1`). For each file, multiplying the matrix by ten and writing float32 values in MATLAB column order reproduces the corresponding BrainVision signal file by SHA-256. The header resolution of 0.1 reverses that scaling. The header labels amplitudes in µV, but the Zenodo variable definitions give no voltage unit. Verify the physical calibration before quantitative use.
+All 66 MATLAB files contribute their V1 voltage matrix (`erp1`). The source filenames identify 21 mice across 33 sessions. Each session includes one control matrix and one oddball matrix. We matched the exports to source files by comparing SHA-256 hashes of the signal bytes with each matrix multiplied by ten and written as float32 in MATLAB column order. We grouped both conditions and all sessions of each mouse under one subject label.
 
-The export omits ACa voltage (`erp2`), time-frequency arrays and axes, locomotion signals, rejection flags and stimulus identities. It contains neither the MATLAB containers nor the separate imaging data. Trials flagged upstream have not been removed from the exported matrices. Marker files contain no trial events.
+- Nine mice have one `ses-pre` session each, corresponding to the source pre group.
+- Twelve DREADDs mice have two sessions each. In `ses-1sal`, `ses-2sal`, `ses-1dcz` and `ses-2dcz`, the digit gives the source session number. The suffix denotes saline or deschloroclozapine (DCZ).
+- `task-visualControl` identifies the 33 control runs (`controlrun`, random grating orientations). `task-visualOddball` identifies the 33 test runs (`testrun`, oddball sequences).
+- `ieeg` indicates intracortical acquisition. `acq-V1LFP` identifies the V1 local field potential.
 
-## How to read the labels
+The export omits ACa voltage, time-frequency arrays and axes, locomotion signals, trial rejection flags and stimulus identities. It excludes the MATLAB containers and separate imaging data. Marker files contain no trial events. Trials flagged upstream remain in the matrices. Consult the source `rej` and `trials1` arrays for exclusions and stimulus codes before analysis.
 
-The source filenames identify 21 mice across 66 files. Nine mice contribute 18 files in the pre group and twelve contribute 48 files in the DREADDs group. The paper also describes an animal without V1 data. The 66 subject folders and participant rows index exported matrices, so counting them as independent mice would inflate the sample size.
+## Reading a matrix
 
-The legacy `task-rest` and `eeg` paths are misleading. Use the JSON TaskName for the visual condition. It comes from the source filename identified by the signal checksum.
+The paper describes a bipolar V1 electrode and a Warner Instruments DP-304A differential amplifier (0–500 Hz, gain 1,000), with Digitimer D400 mains noise cancellation. The electrode tables describe the two contacts as V1a and V1b without assigning polarity. Individual contact coordinates and sizes are unavailable.
 
-- `visualControl` corresponds to `controlrun` (33 matrices with random grating orientations).
-- `visualOddball` corresponds to `testrun` (33 matrices with oddball sequences).
+Acquisition and export both use 1,000 Hz. Each trace spans 1,350 samples from −500 ms to just before +850 ms relative to stimulus onset. Sample 501 in one-based indexing is time zero. Correcting the BrainVision sampling interval to 1,000 microseconds required no resampling. The header resolution of 0.1 reverses the export scaling. The inherited µV label is a file convention. The Zenodo variable definitions do not establish the voltage unit, so verify calibration before quantitative use.
 
-The paper reports a Warner Instruments DP-304A differential amplifier and 1,000 Hz acquisition. Each matrix has 344, 348 or 350 trial traces of 1,350 samples. Zenodo describes the window as −500 to +850 ms relative to stimulus onset. The channel tables use MISC for these parallel trial traces. They do not represent separate electrodes. The electrode reference is unspecified in the export.
-
-The existing headers encode 250 Hz, so software reports 5.4 seconds for a 1.35-second trial window. The JSON sampling frequency and duration describe that file encoding. RecordingType is continuous because each exported file contains one uninterrupted block with trials arranged in parallel. The source data are epoched. NeuralReport checks file readability under the legacy EEG layout. Its subject, channel and duration totals have no biological interpretation. The animal grouping, filenames and time axis require an agreed animal LFP representation before scientific use.
+Each file has one uninterrupted block (`RecordingType` is `continuous`) holding 344, 348 or 350 parallel trial traces. The source is epoched. `Trial001` onward follows the row order of `erp1`. The channel tables mark these traces as MISC. NeuralReport measures file readability and reports the sum of the 66 block lengths (89.1 seconds). That total does not measure the time mice spent in the experiment. The original parallel layout remains pending confirmation of how to represent animal LFP trials.
 
 ## Animal ethics
 

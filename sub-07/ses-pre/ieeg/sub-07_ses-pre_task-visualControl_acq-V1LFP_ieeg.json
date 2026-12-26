@@ -1,0 +1,33 @@
+{
+  "TaskName": "visualControl",
+  "Manufacturer": "Warner Instruments",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 1000,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1.35,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 344,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "DP-304A",
+  "TaskDescription": "The mouse viewed a sequence of gratings with randomly varying orientations (controlrun).",
+  "RecordingDescription": "One 1.35 s block of parallel V1 LFP trials from erp1. Each MISC trace is a separate trial. The stimulus occurs 0.5 s after the start of every trace.",
+  "HardwareFilters": {
+    "Amplifier": {
+      "HighpassHz": 0,
+      "LowpassHz": 500
+    },
+    "Mains noise cancellation": {
+      "Device": "Digitimer D400",
+      "FrequencyHz": 60
+    }
+  },
+  "iEEGReference": "Bipolar V1 electrode (differential amplifier)",
+  "iEEGPlacementScheme": "Bipolar electrode implanted in mouse primary visual cortex (V1)",
+  "iEEGElectrodeGroups": "One bipolar V1 electrode. MISC rows represent trials from this site.",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0
+}
