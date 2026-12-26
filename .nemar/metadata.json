@@ -80,11 +80,6 @@
       "identifier": "10.1016/j.celrep.2026.118151",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.22774180",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
