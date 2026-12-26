@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
-  "description": "This derivative dataset provides trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation with control (random grating orientations) and oddball sequences. Data from 21 mice across 33 sessions, including pre-session and DREADD saline/deschloroclozapine sessions, are exported in BrainVision format with trials stored side by side. Stimulus codes, threshold-based rejection flags, and BIDS iEEG metadata accompany each file to support studies of global context effects on sensory responses.",
-  "methods_description": "LFPs were recorded from a bipolar V1 electrode with a differential amplifier (0-500 Hz, gain 1,000) and mains noise cancellation, sampled at 1000 Hz. Each trial spans 1,350 samples (-500 ms to just before +850 ms relative to stimulus onset). Voltage matrices were exported to BrainVision with pybv and matched to source files by SHA-256 hashes. The trial indices in the event and channel tables refer to rows of the V1 matrix. Voltage units are undocumented.",
+  "description": "Trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation with control (random grating orientation) and oddball sequences. The BIDS-formatted derivative provides 66 BrainVision files from 21 mice across 33 sessions, including saline and DCZ DREADD conditions. Each file holds 344-350 parallel 1.35-second epochs from a single bipolar site, with stimulus codes and threshold-based rejection flags. The data support the study of global context modulation in V1.",
+  "methods_description": "LFPs were recorded from a bipolar V1 electrode with a Warner Instruments DP-304A differential amplifier (0-500 Hz, gain 1,000) and Digitimer D400 mains noise cancellation, sampled at 1000 Hz. Trials span -500 ms to +850 ms relative to stimulus onset. Source MATLAB matrices were exported to BrainVision format with pybv, and the sampling interval was corrected without resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "local field potential"
     },
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "Primary Visual Cortex",
@@ -36,16 +36,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000087642"
     },
     {
-      "term": "oddball paradigm"
+      "term": "mouse"
     },
     {
-      "term": "mouse"
+      "term": "oddball paradigm"
     },
     {
       "term": "DREADD"
     },
     {
-      "term": "predictive processing"
+      "term": "global context"
     }
   ],
   "related_identifiers": [
@@ -86,5 +86,8 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ac433ccf2b0d6dd3a41c48296ebf2a65b237295eee2493764a3772b7a4e34720"
+  "sizes": [
+    "118 MB (67 files)"
+  ],
+  "source_hash": "f765fa74855f9868ac12acd28903bb78b7aedb7f0aff74f8e52f840355803af2"
 }
