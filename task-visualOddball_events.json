@@ -13,7 +13,7 @@
     "Delimiter": "|"
   },
   "stimulus_code": {
-    "Description": "Integer from trials1. Local and global context follow the V1 oddball contrasts in LFP_analyse_figure1.m and DREADDs_LFP_figure_4.m (https://doi.org/10.5281/zenodo.22774180).",
+    "Description": "Integer from trials1. Local and global context follow the V1 oddball contrasts in LFP_analyse_figure1.m and DREADDs_LFP_figure_4.m (https://github.com/hammjordan/Anterior-cingulate-feedback-facilitates-rapid-global-context-modulation-in-primary-visual-cortex/tree/36c38ead58a04e6a96806cede8df940c551ebae1).",
     "Levels": {
       "1": "Redundant",
       "2": "Locally deviant, globally redundant",

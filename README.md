@@ -59,7 +59,7 @@ Each `events.tsv` row marks a stimulus onset on the trace named in `channel`. Ma
 
 - `rejected` repeats the source threshold flag. Exclude the 1,109 traces marked 1 when applying that criterion. All traces remain in the files.
 - `stimulus_code` preserves the integer in `trials1`. For controls, codes 1 through 8 denote 90°, 0°, 22.5°, 67.5°, 45°, 135°, 157.5° and 112.5°, respectively. For oddball runs, Zenodo defines 1 as redundant and 2 as deviant. The matrices also contain 198 entries each for codes 3 and 4.
-- The [authors’ analysis scripts](https://doi.org/10.5281/zenodo.22774180) distinguish local and global context. In `LFP_analyse_figure1.m` and `DREADDs_LFP_figure_4.m`, the V1 contrasts compare control responses with oddball categories 2 (locally deviant, globally redundant), 3 (locally redundant, globally deviant) and 4 (deviant at both levels). The tables preserve the original codes before the scripts select and balance trials.
+- The [authors’ analysis scripts](https://github.com/hammjordan/Anterior-cingulate-feedback-facilitates-rapid-global-context-modulation-in-primary-visual-cortex/tree/36c38ead58a04e6a96806cede8df940c551ebae1) distinguish local and global context. In `LFP_analyse_figure1.m` and `DREADDs_LFP_figure_4.m`, the V1 contrasts compare control responses with oddball categories 2 (locally deviant, globally redundant), 3 (locally redundant, globally deviant) and 4 (deviant at both levels). The tables preserve the original codes before the scripts select and balance trials.
 - The article describes 250-trial trains in its standard oddball protocol. The counts here follow the deposited matrices. No sequence boundaries were inferred from the article.
 
 | Task | Trial windows | Flagged | Retained after threshold |
