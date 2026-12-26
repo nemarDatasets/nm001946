@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001946-blue)](https://doi.org/10.82901/nemar.nm001946)
+
 # LFP data for "Global context rapidly shapes sensory responses in V1"
 
 This derivative contains trial-aligned local field potentials (LFPs) from mouse primary visual cortex (V1) during visual stimulation. Each BrainVision file stores trials side by side. Read each trace as one 1.35-second trial from a single bipolar site. Counting traces as independent electrodes or concatenating them as uninterrupted experimental time would give misleading results.
