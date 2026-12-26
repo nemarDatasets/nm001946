@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
-  "description": "This derivative dataset provides trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation with control and oddball grating sequences. Data from 21 mice across 33 sessions, including saline and DCZ DREADDs conditions, are exported in BrainVision format with trials stored in parallel. It accompanies the research article 'Anterior cingulate feedback facilitates rapid global context modulation in primary visual cortex' (Peterka et al., Cell Reports, 2026), which examines how global context rapidly shapes sensory responses in V1.",
-  "methods_description": "LFPs were recorded from a bipolar V1 electrode using a Warner Instruments DP-304A differential amplifier (0-500 Hz, gain 1,000) with Digitimer D400 mains noise cancellation, sampled at 1000 Hz. Each trial spans 1.35 s (-500 to +850 ms relative to stimulus onset). Each parallel BrainVision trace represents one epoch at the same bipolar site. The physical voltage unit is unknown. Event tables identify stimulus codes and trial rejection flags.",
+  "description": "This derivative dataset contains trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation with control (random grating orientation) and oddball sequences. Data come from 21 mice across 33 sessions, including DREADDs animals treated with saline or deschloroclozapine. Trials are stored side by side in BrainVision files, each spanning 1.35 s around stimulus onset, with stimulus codes and threshold-based rejection flags provided in the events tables.",
+  "methods_description": "Bipolar V1 LFP was recorded in mice with a Warner Instruments DP-304A differential amplifier (0-500 Hz, gain 1,000) and Digitimer D400 mains noise cancellation, at 1000 Hz. Trials span -500 ms to just before +850 ms relative to stimulus onset (1,350 samples). Source MATLAB matrices were exported to BrainVision format with pybv without resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,28 +31,21 @@
       "term": "primary visual cortex"
     },
     {
-      "term": "mouse"
-    },
-    {
       "term": "oddball paradigm"
     },
     {
-      "term": "DREADDs"
+      "term": "mouse"
     },
     {
       "term": "iEEG"
     },
     {
-      "term": "deschloroclozapine"
+      "term": "DREADD"
     },
     {
-      "term": "global context"
-    },
-    {
-      "term": "sensory prediction"
-    },
-    {
-      "term": "anterior cingulate cortex"
+      "term": "Visual Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
     }
   ],
   "related_identifiers": [
@@ -92,5 +85,8 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e5db5272b2e89cb29e64f80d74fcb1732e42718dc1d967f4f6a5bfa529b9b78b"
+  "sizes": [
+    "119 MB (134 files)"
+  ],
+  "source_hash": "44636cd04df7298334032675cccf42d01b888281e7001b0fc9aeefed3bf7af5f"
 }
