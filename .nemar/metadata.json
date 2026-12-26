@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LFP data for \"Global context rapidly shapes sensory responses in V1\"",
-  "description": "This derivative dataset contains trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation with control (random grating orientation) and oddball sequences. Data come from 21 mice across 33 sessions, including DREADDs animals treated with saline or deschloroclozapine. Trials are stored side by side in BrainVision files, each spanning 1.35 s around stimulus onset, with stimulus codes and threshold-based rejection flags provided in the events tables.",
-  "methods_description": "Bipolar V1 LFP was recorded in mice with a Warner Instruments DP-304A differential amplifier (0-500 Hz, gain 1,000) and Digitimer D400 mains noise cancellation, at 1000 Hz. Trials span -500 ms to just before +850 ms relative to stimulus onset (1,350 samples). Source MATLAB matrices were exported to BrainVision format with pybv without resampling.",
+  "description": "This BIDS derivative contains trial-aligned local field potentials (LFPs) recorded from mouse primary visual cortex (V1) during visual stimulation with control (random grating orientations) and oddball sequences. Data from 21 mice across 33 sessions, including DREADDs mice given saline or deschloroclozapine, are exported as BrainVision files with trials stored in parallel, together with stimulus codes and threshold-based rejection flags. It accompanies a study of how global context rapidly shapes sensory responses in V1.",
+  "methods_description": "LFPs were acquired from a bipolar V1 electrode using a Warner Instruments DP-304A differential amplifier (0-500 Hz, gain 1,000) with Digitimer D400 mains noise cancellation, at 1000 Hz. Each trial spans 1.35 s (-500 ms to +850 ms relative to stimulus onset). Voltage matrices were matched to the source Zenodo files by SHA-256 hashing and exported to BrainVision format with pybv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,12 @@
       "term": "local field potential"
     },
     {
-      "term": "primary visual cortex"
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Primary Visual Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000087642"
     },
     {
       "term": "oddball paradigm"
@@ -37,15 +42,7 @@
       "term": "mouse"
     },
     {
-      "term": "iEEG"
-    },
-    {
-      "term": "DREADD"
-    },
-    {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+      "term": "DREADD chemogenetics"
     }
   ],
   "related_identifiers": [
@@ -67,13 +64,16 @@
     {
       "identifier": "10.1016/j.celrep.2026.118151",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
+  ],
+  "sizes": [
+    "119 MB (134 files)"
   ],
   "formats": [
     ".eeg",
@@ -85,8 +85,5 @@
     ".vmrk",
     ".yml"
   ],
-  "sizes": [
-    "119 MB (134 files)"
-  ],
-  "source_hash": "44636cd04df7298334032675cccf42d01b888281e7001b0fc9aeefed3bf7af5f"
+  "source_hash": "95d40bc7ff7008e9ee4bea47cd706141c77178ddf33e384fd745c60bd5a47b46"
 }
